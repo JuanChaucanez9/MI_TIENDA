@@ -1,0 +1,18 @@
+/*
+ * Archivo: assets/css/style.css
+ * Descripcion: Estilos minimos.
+ */
+body {
+    padding-top: 20px;
+}
+.product-image {
+    max-width: 100px;
+    height: auto;
+}
+.product-detail-image {
+    max-width: 300px;
+    height: auto;
+}
+.action-links a {
+    margin-right: 10px;
+}

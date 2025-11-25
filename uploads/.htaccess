@@ -1,0 +1,16 @@
+#
+# Archivo: uploads/.htaccess
+# Descripcion: Prevenir la ejecucion de scripts.
+#
+
+Options -Indexes
+<Files *.*>
+    SetHandler none
+    SetHandler default-handler
+</Files>
+<FilesMatch "\.(php|phtml|php3|php4|php5|php7|phps|cgi|pl|py|jsp|asp|sh|bash)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+# Opcional: Forzar descarga o visualizacion como imagen
+ForceType application/octet-stream
